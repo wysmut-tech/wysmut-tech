@@ -29,7 +29,7 @@
   <summary><b>More</b></summary>
   <br/>
 
-  - I currently work as a **Technical Product Manager**.
+  - I currently work as a **Senior Engineer**.
    
   - I study and research **AI/DS** at **FIT NSU**.
   
